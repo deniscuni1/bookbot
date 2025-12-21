@@ -27,7 +27,7 @@ I built Bookbot to practice:
   bookbot/
   ├── .gitignore
   ├── main.py
-  └── stats.py.py
+  ├── stats.py.py
   ├── books/
   |   └── frankenstein.txt
   |   └── mobydick.txt
