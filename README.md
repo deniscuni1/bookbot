@@ -22,8 +22,6 @@ I built Bookbot to practice:
 ## Tech stack
 - Python 3.x
 ## Project structure
-
-.
   bookbot/
   ├── .gitignore
   ├── main.py
