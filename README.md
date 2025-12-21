@@ -1,8 +1,4 @@
----
 
-## Bookbot — README.md
-
-```markdown
 # Bookbot
 
 A small command-line tool that analyzes a text file and produces a summary report including word counts and character frequency.
