@@ -1,9 +1,9 @@
 ---
 
-## 3) Bookbot — README.md (paste this)
+## Bookbot — README.md
 
 ```markdown
-# Bookbot (Python)
+# Bookbot
 
 A small command-line tool that analyzes a text file and produces a summary report including word counts and character frequency.
 
