@@ -18,12 +18,13 @@ I built Bookbot to practice:
 ## Tech stack
 - Python 3.x
 ## Project structure
-  bookbot/
-  ├── .gitignore
-  ├── main.py
-  ├── stats.py.py
-  ├── books/
-  |   └── frankenstein.txt
-  |   └── mobydick.txt
-  |   └── prideandprejudice.txt
-  └── README.md
+```text
+├──bookbot/
+   ├── .gitignore
+   ├── main.py
+   ├── stats.py.py
+   ├── books/
+   |   └── frankenstein.txt
+   |   └── mobydick.txt
+   |   └── prideandprejudice.txt
+   └── README.md
